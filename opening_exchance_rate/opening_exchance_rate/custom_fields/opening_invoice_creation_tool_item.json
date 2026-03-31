@@ -1,0 +1,12 @@
+{
+ "Opening Invoice Creation Tool Item": [
+  {
+   "dt": "Opening Invoice Creation Tool Item",
+   "fieldname": "custom_exchange_rate",
+   "fieldtype": "Float",
+   "insert_after": "qty",
+   "label": "Exchange Rate",
+   "module": "Opening Exchance Rate"
+  }
+ ]
+}

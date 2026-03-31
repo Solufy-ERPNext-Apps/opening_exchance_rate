@@ -7,6 +7,7 @@ app_license = "mit"
 
 # Apps
 # ------------------
+after_migrate = "opening_exchance_rate.migrate.after_migrate"
 
 # required_apps = []
 
@@ -20,7 +21,9 @@ app_license = "mit"
 # 		"has_permission": "opening_exchance_rate.api.permission.has_app_permission"
 # 	}
 # ]
-
+override_doctype_class = {
+    "Opening Invoice Creation Tool": "opening_exchance_rate.OpeningInvoiceCreationTool.CustomOpeningInvoiceCreationTool"
+}
 # Includes in <head>
 # ------------------
 
